@@ -5,6 +5,22 @@
     {
       "AbsoluteMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|c:\\users\\valca\\source\\repos\\pruebagithub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|c:\\users\\valca\\source\\repos\\pruebagithub\\carritodecompras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|solutionrelative:carritodecompras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|c:\\users\\valca\\source\\repos\\pruebagithub\\tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|solutionrelative:tienda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|c:\\users\\valca\\source\\repos\\pruebagithub\\lineacarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|solutionrelative:lineacarrito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|c:\\users\\valca\\source\\repos\\pruebagithub\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35A0F757-B4F8-4F4C-8437-56EBF3040450}|PruebaGithub.csproj|solutionrelative:producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -13,9 +29,65 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 216,
-          "SelectedChildIndex": 0,
+          "DockedWidth": 382,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarritoDeCompras.cs",
+              "DocumentMoniker": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\CarritoDeCompras.cs",
+              "RelativeDocumentMoniker": "CarritoDeCompras.cs",
+              "ToolTip": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\CarritoDeCompras.cs",
+              "RelativeToolTip": "CarritoDeCompras.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAEwBIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:28:05.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tienda.cs",
+              "DocumentMoniker": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\Tienda.cs",
+              "RelativeDocumentMoniker": "Tienda.cs",
+              "ToolTip": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\Tienda.cs",
+              "RelativeToolTip": "Tienda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:29:09.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LineaCarrito.cs",
+              "DocumentMoniker": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\LineaCarrito.cs",
+              "RelativeDocumentMoniker": "LineaCarrito.cs",
+              "ToolTip": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\LineaCarrito.cs",
+              "RelativeToolTip": "LineaCarrito.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:27:02.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\Producto.cs",
+              "RelativeDocumentMoniker": "Producto.cs",
+              "ToolTip": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\Producto.cs",
+              "RelativeToolTip": "Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T20:25:19.214Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,14 +96,10 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\valca\\source\\repos\\PruebaGithub\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwDAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-19T19:00:56.619Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
             }
           ]
         }

@@ -1,0 +1,7 @@
+C:\Users\valca\source\repos\PruebaGithub\bin\Debug\PruebaGithub.exe.config
+C:\Users\valca\source\repos\PruebaGithub\bin\Debug\PruebaGithub.exe
+C:\Users\valca\source\repos\PruebaGithub\bin\Debug\PruebaGithub.pdb
+C:\Users\valca\source\repos\PruebaGithub\obj\Debug\PruebaGithub.csproj.AssemblyReference.cache
+C:\Users\valca\source\repos\PruebaGithub\obj\Debug\PruebaGithub.csproj.CoreCompileInputs.cache
+C:\Users\valca\source\repos\PruebaGithub\obj\Debug\PruebaGithub.exe
+C:\Users\valca\source\repos\PruebaGithub\obj\Debug\PruebaGithub.pdb
